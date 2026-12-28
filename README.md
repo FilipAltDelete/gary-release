@@ -8,15 +8,18 @@ Tests a Pokémon Champions doubles team by playing thousands of AI games with it
 |---|---|
 | Windows | `…-win-x64-portable.exe`: one file, nothing to install |
 | Windows, starts faster | `…-win-x64.zip`: choose Extract all, then open `Poke Sim.exe` |
-| Linux | `….AppImage`: make it executable, then open it |
+| Linux | `…-linux-x86_64.AppImage`: make it executable, then open it |
+| Steam Deck | `…-steamdeck.AppImage`: see below |
 
 Windows may warn about an unknown publisher, because the app is not signed. Choose **More info**, then **Run anyway**.
+
+On a Steam Deck, in Desktop Mode: download the file and allow it to run as a program under Properties, Permissions. In Steam, choose Games, Add a Non-Steam Game, Browse, and select it. Back in Gaming Mode, choose the **Gamepad** template in its controller settings.
 
 Your account, teams and results stay on your computer. A new version keeps them:
 
 - Windows: `%APPDATA%\Poke Sim\data`
-- Linux: `~/.config/Poke Sim/data`
+- Linux and Steam Deck: `~/.config/Poke Sim/data`
 
-The AI coach downloads its language model, about 790 MB, the first time you use it. Pokémon pictures need an internet connection.
+The AI coach downloads its language model, about 790 MB, the first time you use it. Pokémon pictures and cries need an internet connection.
 
 This is an unofficial fan project, not connected to Nintendo, Game Freak or The Pokémon Company. Battles run on [Pokémon Showdown](https://github.com/smogon/pokemon-showdown) (MIT license), and usage data comes from PokéBase.
