@@ -16,6 +16,8 @@ Windows may warn about an unknown publisher, because the app is not signed. Choo
 
 On a Steam Deck, in Desktop Mode: download the file and allow it to run as a program under Properties, Permissions. In Steam, choose Games, Add a Non-Steam Game, Browse, and select it. Back in Gaming Mode, choose the **Gamepad** template in its controller settings.
 
+From version 1.2.0, the app installs new versions itself: open **Updates** in the menu and press **Update and restart**. The Windows versions that need no installing show a link instead.
+
 Your account, teams and results stay on your computer. A new version keeps them:
 
 - Windows: `%APPDATA%\Poke Sim\data`
