@@ -6,8 +6,9 @@ Tests a Pokémon Champions doubles team by playing thousands of AI games with it
 
 | System | File |
 |---|---|
-| Windows | `…-win-x64-portable.exe`: one file, nothing to install |
-| Windows, starts faster | `…-win-x64.zip`: choose Extract all, then open `Poke Sim.exe` |
+| Windows | `…-win-x64-setup.exe`: installs the app |
+| Windows, without installing | `…-win-x64-portable.exe`: one file, just open it |
+| Windows, without installing, starts faster | `…-win-x64.zip`: choose Extract all, then open `Poke Sim.exe` |
 | Linux | `…-linux-x86_64.AppImage`: make it executable, then open it |
 | Steam Deck | `…-steamdeck.AppImage`: see below |
 
